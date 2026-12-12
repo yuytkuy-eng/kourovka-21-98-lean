@@ -1,0 +1,7 @@
+/.lake/
+*.olean
+*.ilean
+*.trace
+/_extra/
+/_local/
+/lakefile.local.toml
